@@ -31,7 +31,7 @@ A Mamdani-type Fuzzy Logic Controller is implemented for effective control and i
 
 ## Project File
 
-`presentfuzzy1.slx` – Main MATLAB/Simulink simulation model.
+`hybrisfuzzy` – Main MATLAB/Simulink simulation model.
 
 ## Objective
 
